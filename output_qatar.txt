@@ -1,8 +1,9 @@
-AVAILABLE DESTINATIONS (193)
+AVAILABLE DESTINATIONS (194)
 3. Albania Global standard-Letter QAR 15.00
 4. Algeria Global standard-Letter QAR 10.00
 5. American Samoa Global standard-Letter QAR 15.00
 6. Andorra Global standard-Letter QAR 15.00
+7. Angola Global standard-Letter QAR 15.00
 8. Anguilla Global standard-Letter QAR 15.00
 10. Antigua & Barbuda Global standard-Letter QAR 15.00
 11. Argentina Global standard-Letter QAR 15.00
@@ -193,10 +194,9 @@ AVAILABLE DESTINATIONS (193)
 248. Zimbabwe Global standard-Letter QAR 15.00
 117. Korea(South) Global standard-Letter QAR 15.00
 
-SUSPENDED DESTINATIONS - Global standard-Letter unavailable (55)
+SUSPENDED DESTINATIONS - Global standard-Letter unavailable (54)
 1. Afghanistan (No price)
 2. Åland Islands (No price)
-7. Angola (No price)
 9. Antarctica (No price)
 28. Bonaire, Sint Eustatius and Saba (No price)
 29. Bosnia-Herzegovina (No price)
