@@ -1,4 +1,4 @@
-name: Update Qatar Post list
+name: Update Qatar Post website
 on:
   schedule:
     - cron: "0 2 * * *"
